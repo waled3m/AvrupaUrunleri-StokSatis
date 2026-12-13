@@ -1,0 +1,14 @@
+# Depoya yalnızca proje dosyaları girer (izin listesi):
+# önce her şey hariç tutulur, sonra gerekli klasörler eklenir.
+/*
+!/.gitignore
+!/README.md
+!/SQL/
+!/Diyagram/
+!/App/
+
+# Derleme çıktıları ve kişisel Visual Studio ayarları
+bin/
+obj/
+.vs/
+*.user
